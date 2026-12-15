@@ -3,14 +3,8 @@
   <img src="assets/header-light.png" width="100%" alt="voidnpe: open-source software for Samsung TVs." />
 </picture>
 
-Hi! I'm voidnpe. I wanted my Samsung TV to run the apps I like without a fight,
-so I started [**TizenShelf**](https://github.com/tizenshelf): a free app store
-for Tizen TVs. It's still young and there's lots to do. Help is very welcome,
-even if you only own the TV.
+Hi, I'm voidnpe.
 
-I also keep a [Nuvio fork](https://github.com/voidnpe/NuvioTVSmart) that updates
-itself on the TV.
-
-[TizenShelf website](https://tizenshelf.github.io/tizenshelf/) ·
-[How to help](https://github.com/tizenshelf/tizenshelf/blob/main/CONTRIBUTING.md) ·
-[Say hi](https://github.com/tizenshelf/tizenshelf/discussions)
+I wanted my Samsung TV to run the apps I like, so I made [TizenShelf](https://github.com/tizenshelf).
+It works on my TV and should work on yours. If it doesn't,
+[open an issue](https://github.com/tizenshelf/tizenshelf/issues).
